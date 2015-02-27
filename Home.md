@@ -8,3 +8,4 @@
 
 ### Future features:
 * fulltext search
+* query-builder
